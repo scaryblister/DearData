@@ -11,7 +11,7 @@ date,time,place,firstApp,reason
 19/10/2026,13:03,university,instagram,entertainment
 19/10/2026,13:30,university,tikTok,entertainment
 19/10/2026,15:02,university,chrome,other
-19/10/2026,15:15,universiy,chrome,other
+19/10/2026,15:15,university,chrome,other
 19/10/2026,17:03,outside,youtube,habit
 19/10/2026,17:32,bus,spotify,music
 19/10/2026,17:38,bus,spotify,music
