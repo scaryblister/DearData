@@ -3,7 +3,7 @@ When updating mydata.txt, drag it into processing again to refresh it then commi
 to keep up to date
 */
 
-// Dear Data 100 - My Phone Unlocks acrosss 18/10/26 to 6/12/26
+// Dear Data 100 - My Phone Unlocks acrosss 18/10/26 to 6/12/26, 105 data items collected
 // Every time I unlocked my phone becomes one "app icon" on a phone home screen.
 //   colour  = why I unlocked it
 //   letters = first two letters of the first app I opened (key at the bottom)
